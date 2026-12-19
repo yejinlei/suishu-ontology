@@ -18,8 +18,12 @@ window.SITE = {
   ],
   "bodies": [
     [
-      "juan",
-      "卷"
+      "benji",
+      "本纪"
+    ],
+    [
+      "zhi",
+      "志"
     ]
   ],
   "chapterWord": "篇",
